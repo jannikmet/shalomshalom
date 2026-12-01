@@ -522,14 +522,14 @@ URL:https://www.muenchen.de/veranstaltungen/freizeit/feste-festivals/zamanand-fe
 END:VEVENT
 BEGIN:VEVENT
 UID:architektouren-2027@jannik-events
-DTSTAMP:20261103T120000Z
+DTSTAMP:20261201T090000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
-SUMMARY:⚠️ NICHT FINAL – Architektouren 2027
+SUMMARY:Architektouren 2027
 LOCATION:Diverse Bauten\, München und Oberbayern
-DESCRIPTION:Termin 2027 noch nicht veröffentlicht – Platzhalter (letztes Juni-Wochenende). Kostenlose Führungen durch neue Architektur.\nQuelle: https://www.byak.de
-URL:https://www.byak.de
+DESCRIPTION:Termin bestätigt: Sa/So 26./27.06.2027 (welche Bauten an welchem Tag\, wird später festgelegt). Kostenlose Führungen durch neue Architektur.\nQuelle: https://www.byak.de/planen-und-bauen/architektur-baukultur/architektouren.html
+URL:https://www.byak.de/planen-und-bauen/architektur-baukultur/architektouren.html
 END:VEVENT
 BEGIN:VEVENT
 UID:tunix-2027@jannik-events
